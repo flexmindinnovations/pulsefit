@@ -1,0 +1,81 @@
+# Re-export all ORM models so Alembic's env.py can import Base and see all tables
+from app.core.database import Base  # noqa: F401
+from app.models.activity import (  # noqa: F401
+    Attendance,
+    AttendanceMethod,
+    Notification,
+    NotificationChannel,
+    NotificationStatus,
+    NotificationType,
+    Payment,
+    PaymentGateway,
+    PaymentStatus,
+    SessionStatus,
+    TrainingSession,
+    ClassSchedule,
+    Booking,
+)
+from app.models.communications import (  # noqa: F401
+    CommunicationLog,
+    CommunicationRule,
+    CommChannel,
+    CommStatus,
+    MessageTemplate,
+    TriggerType,
+)
+from app.models.fitness import (  # noqa: F401
+    DietPlan,
+    Exercise,
+    ExerciseType,
+    Meal,
+    MealType,
+    WorkoutPlan,
+)
+from app.models.member import Gender, Gym, Member, Trainer, TrainerAssignment  # noqa: F401
+from app.models.subscription import (  # noqa: F401
+    Currency,
+    MemberSubscription,
+    SubscriptionPlan,
+    SubscriptionStatus,
+)
+from app.models.user import User, UserRole  # noqa: F401
+
+__all__ = [
+    "Base",
+    "User",
+    "UserRole",
+    "Gym",
+    "Gender",
+    "Member",
+    "Trainer",
+    "TrainerAssignment",
+    "SubscriptionPlan",
+    "MemberSubscription",
+    "SubscriptionStatus",
+    "Currency",
+    "Attendance",
+    "AttendanceMethod",
+    "Payment",
+    "PaymentStatus",
+    "PaymentGateway",
+    "TrainingSession",
+    "SessionStatus",
+    "Notification",
+    "NotificationType",
+    "NotificationChannel",
+    "NotificationStatus",
+    "WorkoutPlan",
+    "Exercise",
+    "ExerciseType",
+    "DietPlan",
+    "Meal",
+    "MealType",
+    "ClassSchedule",
+    "Booking",
+    "CommunicationRule",
+    "MessageTemplate",
+    "CommunicationLog",
+    "TriggerType",
+    "CommChannel",
+    "CommStatus",
+]

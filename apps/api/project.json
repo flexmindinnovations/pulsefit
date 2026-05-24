@@ -1,0 +1,80 @@
+{
+  "name": "api",
+  "root": "apps/api",
+  "projectType": "application",
+  "sourceRoot": "apps/api/app",
+  "tags": ["scope:api", "type:app", "lang:python"],
+  "targets": {
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": ".\\.venv\\Scripts\\uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload",
+        "cwd": "apps/api"
+      }
+    },
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": ".\\.venv\\Scripts\\python -m build",
+        "cwd": "apps/api"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": ".\\.venv\\Scripts\\pytest tests/ -v --cov=app --cov-report=term-missing",
+        "cwd": "apps/api"
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": ".\\.venv\\Scripts\\ruff check app/ && .\\.venv\\Scripts\\ruff format --check app/",
+        "cwd": "apps/api"
+      }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": ".\\.venv\\Scripts\\mypy app/",
+        "cwd": "apps/api"
+      }
+    },
+    "migrate": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": ".\\.venv\\Scripts\\python -X utf8 -m alembic upgrade head",
+        "cwd": "apps/api"
+      }
+    },
+    "migrate:create": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": ".\\.venv\\Scripts\\python -X utf8 -m alembic revision --autogenerate -m \"init_schema\"",
+        "cwd": "apps/api"
+      }
+    },
+    "worker": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": ".\\.venv\\Scripts\\celery -A app.tasks.celery_app worker --loglevel=info",
+        "cwd": "apps/api"
+      }
+    },
+    "seed": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": ".\\.venv\\Scripts\\python -X utf8 app/seed.py",
+        "cwd": "apps/api"
+      }
+    },
+    "codegen": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npx openapi-typescript http://localhost:8000/openapi.json -o ../../libs/types/src/generated.ts",
+        "cwd": "apps/api"
+      },
+      "dependsOn": ["serve"]
+    }
+  }
+}

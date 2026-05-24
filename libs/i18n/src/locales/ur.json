@@ -1,0 +1,172 @@
+{
+  "common": {
+    "app_name": "PulseFit",
+    "loading": "لوڈ ہو رہا ہے...",
+    "save": "محفوظ کریں",
+    "cancel": "منسوخ کریں",
+    "delete": "حذف کریں",
+    "edit": "ترمیم کریں",
+    "create": "بنائیں",
+    "remove": "ہٹائیں",
+    "add": "شامل کریں",
+    "close": "بند کریں",
+    "back": "واپس",
+    "next": "اگلا",
+    "previous": "پچھلا",
+    "submit": "جمع کریں",
+    "confirm": "تصدیق کریں",
+    "confirm_delete": "کیا آپ اسے حذف کرنا چاہتے ہیں؟",
+    "search": "تلاش کریں",
+    "filter": "فلٹر",
+    "export": "برآمد کریں",
+    "active": "فعال",
+    "inactive": "غیر فعال",
+    "yes": "ہاں",
+    "no": "نہیں",
+    "unknown": "نامعلوم",
+    "na": "—",
+    "today": "آج",
+    "yesterday": "کل"
+  },
+  "auth": {
+    "sign_in": "سائن ان کریں",
+    "login": "لاگ ان",
+    "logout": "لاگ آؤٹ",
+    "register": "رجسٹر کریں",
+    "email_address": "ای میل پتہ",
+    "password": "پاس ورڈ",
+    "confirm_password": "پاس ورڈ کی تصدیق کریں",
+    "new_password": "نیا پاس ورڈ",
+    "forgot_password": "پاس ورڈ بھول گئے؟",
+    "reset_password": "پاس ورڈ ری سیٹ کریں",
+    "welcome_back": "واپسی پر خوش آمدید",
+    "login_subtitle": "اپنے PulseFit اکاؤنٹ میں سائن ان کریں",
+    "invalid_credentials": "غلط ای میل یا پاس ورڈ"
+  },
+  "dashboard": {
+    "dashboard": "ڈیش بورڈ",
+    "title": "ڈیش بورڈ",
+    "overview": "جائزہ",
+    "total_members": "کل اراکین",
+    "active_members": "فعال اراکین",
+    "expiring_soon": "جلد ختم ہونے والے",
+    "revenue_today": "آج کی آمدنی",
+    "revenue_month": "اس مہینے کی آمدنی"
+  },
+  "members": {
+    "title": "اراکین",
+    "members": "اراکین",
+    "add_member": "رکن شامل کریں",
+    "edit_member": "رکن میں ترمیم کریں",
+    "full_name": "پورا نام",
+    "first_name": "پہلا نام",
+    "last_name": "آخری نام",
+    "phone": "فون نمبر",
+    "email_address": "ای میل پتہ",
+    "no_members": "کوئی ریکارڈ نہیں ملا",
+    "search_members": "اراکین تلاش کریں..."
+  },
+  "subscriptions": {
+    "subscription_plan": "رکنیت منصوبہ",
+    "membership": "رکنیت",
+    "title": "رکنیتیں",
+    "add_plan": "منصوبہ شامل کریں",
+    "plan_name": "منصوبے کا نام",
+    "duration": "مدت",
+    "price": "قیمت",
+    "features": "خصوصیات",
+    "renew": "تجدید کریں",
+    "renew_now": "ابھی تجدید کریں",
+    "status_active": "فعال",
+    "status_expired": "ختم شدہ"
+  },
+  "attendance": {
+    "title": "حاضری",
+    "attendance": "حاضری",
+    "check_in": "چیک ان",
+    "check_out": "چیک آؤٹ",
+    "scan_qr": "QR کوڈ اسکین کریں",
+    "checked_in": "کامیابی سے چیک ان ہو گئے",
+    "invalid_qr": "غلط یا میعاد ختم QR کوڈ"
+  },
+  "payments": {
+    "title": "ادائیگیاں",
+    "payment_history": "ادائیگی کی تاریخ",
+    "pay_now": "ابھی ادائیگی کریں",
+    "amount": "رقم",
+    "payment_success": "ادائیگی کامیاب",
+    "payment_failed": "ادائیگی ناکام"
+  },
+  "classes": {
+    "classes": "کلاسز",
+    "title": "کلاسز",
+    "class_name": "کلاس کا نام"
+  },
+  "trainers": {
+    "trainers": "ٹرینرز",
+    "trainer": "ٹرینر",
+    "title": "ٹرینرز",
+    "add_trainer": "ٹرینر شامل کریں"
+  },
+  "communications": {
+    "communications": "مواصلات",
+    "title": "مواصلات",
+    "rules": "اصول",
+    "templates": "ٹیمپلیٹس",
+    "delivery_log": "ترسیل لاگ",
+    "status": "حالت",
+    "sent": "بھیجا گیا",
+    "failed": "ناکام"
+  },
+  "analytics": {
+    "analytics": "تجزیات",
+    "title": "تجزیات",
+    "revenue": "آمدنی",
+    "attendance": "حاضری",
+    "membership": "رکنیت"
+  },
+  "settings": {
+    "settings": "ترتیبات",
+    "title": "ترتیبات",
+    "gym_name": "جم کا نام",
+    "address": "پتہ",
+    "phone": "فون",
+    "email": "ای میل"
+  },
+  "users": {
+    "users": "صارفین",
+    "title": "صارفین",
+    "user": "صارف",
+    "name": "نام",
+    "email": "ای میل",
+    "role": "کردار"
+  },
+  "nutrition": {
+    "nutrition": "غذائیت",
+    "diet_plan": "غذائی منصوبہ",
+    "daily_calories": "روزانہ کیلوریز"
+  },
+  "language": {
+    "language": "زبان",
+    "select_language": "زبان منتخب کریں",
+    "english": "English",
+    "hindi": "हिन्दी",
+    "marathi": "मराठी",
+    "urdu": "اردو"
+  },
+  "notifications": {
+    "notifications": "اطلاعات",
+    "notification": "اطلاع"
+  },
+  "validation": {
+    "error_something_went_wrong": "کچھ غلط ہوا۔ دوبارہ کوشش کریں۔",
+    "error_network_issue": "نیٹ ورک خرابی۔ اپنا کنیکشن چیک کریں۔",
+    "error_unauthorized_access": "آپ کو یہ کام کرنے کا اختیار نہیں۔"
+  },
+  "toast_messages": {
+    "saved_successfully": "کامیابی سے محفوظ ہو گیا!",
+    "created_successfully": "کامیابی سے بنایا گیا!",
+    "deleted_successfully": "کامیابی سے حذف ہو گیا!",
+    "success": "کامیابی!"
+  }
+}

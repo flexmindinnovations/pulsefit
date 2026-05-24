@@ -1,0 +1,172 @@
+{
+  "common": {
+    "app_name": "PulseFit",
+    "loading": "लोड होत आहे...",
+    "save": "जतन करा",
+    "cancel": "रद्द करा",
+    "delete": "हटवा",
+    "edit": "संपादित करा",
+    "create": "तयार करा",
+    "remove": "हटवा",
+    "add": "जोडा",
+    "close": "बंद करा",
+    "back": "मागे",
+    "next": "पुढे",
+    "previous": "मागील",
+    "submit": "सादर करा",
+    "confirm": "पुष्टी करा",
+    "confirm_delete": "तुम्हाला हे हटवायचे आहे का?",
+    "search": "शोधा",
+    "filter": "फिल्टर",
+    "export": "निर्यात",
+    "active": "सक्रिय",
+    "inactive": "निष्क्रिय",
+    "yes": "होय",
+    "no": "नाही",
+    "unknown": "अज्ञात",
+    "na": "—",
+    "today": "आज",
+    "yesterday": "काल"
+  },
+  "auth": {
+    "sign_in": "साइन इन करा",
+    "login": "लॉग इन करा",
+    "logout": "लॉग आउट करा",
+    "register": "नोंदणी करा",
+    "email_address": "ईमेल पत्ता",
+    "password": "पासवर्ड",
+    "confirm_password": "पासवर्डची पुष्टी करा",
+    "new_password": "नवीन पासवर्ड",
+    "forgot_password": "पासवर्ड विसरलात?",
+    "reset_password": "पासवर्ड रीसेट करा",
+    "welcome_back": "परत स्वागत आहे",
+    "login_subtitle": "तुमच्या PulseFit खात्यात साइन इन करा",
+    "invalid_credentials": "चुकीचा ईमेल किंवा पासवर्ड"
+  },
+  "dashboard": {
+    "dashboard": "डॅशबोर्ड",
+    "title": "डॅशबोर्ड",
+    "overview": "आढावा",
+    "total_members": "एकूण सदस्य",
+    "active_members": "सक्रिय सदस्य",
+    "expiring_soon": "लवकरच संपणारे",
+    "revenue_today": "आजचे उत्पन्न",
+    "revenue_month": "या महिन्याचे उत्पन्न"
+  },
+  "members": {
+    "title": "सदस्य",
+    "members": "सदस्य",
+    "add_member": "सदस्य जोडा",
+    "edit_member": "सदस्य संपादित करा",
+    "full_name": "पूर्ण नाव",
+    "first_name": "पहिले नाव",
+    "last_name": "आडनाव",
+    "phone": "फोन नंबर",
+    "email_address": "ईमेल पत्ता",
+    "no_members": "कोणताही रिकॉर्ड आढळला नाही",
+    "search_members": "सदस्य शोधा..."
+  },
+  "subscriptions": {
+    "subscription_plan": "सदस्यता योजना",
+    "membership": "सदस्यता",
+    "title": "सदस्यताएं",
+    "add_plan": "योजना जोडा",
+    "plan_name": "योजनेचे नाव",
+    "duration": "कालावधी",
+    "price": "मूल्य",
+    "features": "वैशिष्ट्ये",
+    "renew": "नवीकरण करा",
+    "renew_now": "आत्ता नवीकरण करा",
+    "status_active": "सक्रिय",
+    "status_expired": "संपले"
+  },
+  "attendance": {
+    "title": "उपस्थिती",
+    "attendance": "उपस्थिती",
+    "check_in": "चेक इन",
+    "check_out": "चेक आउट",
+    "scan_qr": "QR कोड स्कॅन करा",
+    "checked_in": "यशस्वीरित्या चेक इन केले",
+    "invalid_qr": "अवैध किंवा कालबाह्य QR कोड"
+  },
+  "payments": {
+    "title": "देयके",
+    "payment_history": "भुगतान इतिहास",
+    "pay_now": "आत्ता पैसे द्या",
+    "amount": "रक्कम",
+    "payment_success": "भुगतान यशस्वी",
+    "payment_failed": "भुगतान अयशस्वी"
+  },
+  "classes": {
+    "classes": "वर्ग",
+    "title": "वर्ग",
+    "class_name": "वर्गाचे नाव"
+  },
+  "trainers": {
+    "trainers": "प्रशिक्षक",
+    "trainer": "प्रशिक्षक",
+    "title": "प्रशिक्षक",
+    "add_trainer": "प्रशिक्षक जोडा"
+  },
+  "communications": {
+    "communications": "संचार",
+    "title": "संचार",
+    "rules": "नियम",
+    "templates": "टेम्पलेट",
+    "delivery_log": "डिलीव्हरी लॉग",
+    "status": "स्थिती",
+    "sent": "पाठवले",
+    "failed": "अयशस्वी"
+  },
+  "analytics": {
+    "analytics": "विश्लेषण",
+    "title": "विश्लेषण",
+    "revenue": "राजस्व",
+    "attendance": "उपस्थिती",
+    "membership": "सदस्यता"
+  },
+  "settings": {
+    "settings": "सेटिंग्ज",
+    "title": "सेटिंग्ज",
+    "gym_name": "जिमचे नाव",
+    "address": "पत्ता",
+    "phone": "फोन",
+    "email": "ईमेल"
+  },
+  "users": {
+    "users": "वापरकर्ते",
+    "title": "वापरकर्ते",
+    "user": "वापरकर्ता",
+    "name": "नाव",
+    "email": "ईमेल",
+    "role": "भूमिका"
+  },
+  "nutrition": {
+    "nutrition": "पोषण",
+    "diet_plan": "आहार योजना",
+    "daily_calories": "दैनिक कॅलोरी"
+  },
+  "language": {
+    "language": "भाषा",
+    "select_language": "भाषा निवडा",
+    "english": "English",
+    "hindi": "हिन्दी",
+    "marathi": "मराठी",
+    "urdu": "اردو"
+  },
+  "notifications": {
+    "notifications": "सूचना",
+    "notification": "सूचना"
+  },
+  "validation": {
+    "error_something_went_wrong": "काहीतरी चूक झाली। कृपया पुन्हा प्रयत्न करा।",
+    "error_network_issue": "नेटवर्क त्रुटी। तुमचे कनेक्शन तपासा।",
+    "error_unauthorized_access": "तुम्हाला अधिकार नाही।"
+  },
+  "toast_messages": {
+    "saved_successfully": "यशस्वीरित्या सहेजले!",
+    "created_successfully": "यशस्वीरित्या तयार केले!",
+    "deleted_successfully": "यशस्वीरित्या हटवले!",
+    "success": "यश!"
+  }
+}

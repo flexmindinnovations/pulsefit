@@ -47,3 +47,37 @@ Thumbs.db
 .claude/settings.local.json
 .nx/polygraph
 .nx/self-healing
+
+# Next.js
+.next/
+out/
+
+# Expo / React Native
+.expo/
+web-build/
+
+# Python (FastAPI API app)
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local Environment Variables (secrets, configs - MUST NOT be pushed)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+*.env
+.env.development
+.env.production
+.env.test

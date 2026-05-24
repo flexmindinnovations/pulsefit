@@ -1,0 +1,36 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "target": "es5",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@pulsefit/types": ["../../libs/types/src/index.ts"],
+      "@pulsefit/i18n": ["../../libs/i18n/src/index.ts"],
+      "@pulsefit/ui-tokens": ["../../libs/ui-tokens/src/index.ts"],
+      "@pulsefit/utils": ["../../libs/utils/src/index.ts"],
+      "@pulsefit/validators": ["../../libs/validators/src/index.ts"],
+      "@pulsefit/api-client": ["../../libs/api-client/src/index.ts"],
+      "@pulsefit/constants": ["../../libs/constants/src/index.ts"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}

@@ -1,0 +1,28 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "target": "es5",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-native",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@pulsefit/types": ["../../libs/types/src/index.ts"],
+      "@pulsefit/i18n": ["../../libs/i18n/src/index.ts"],
+      "@pulsefit/ui-tokens": ["../../libs/ui-tokens/src/index.ts"],
+      "@pulsefit/utils": ["../../libs/utils/src/index.ts"],
+      "@pulsefit/validators": ["../../libs/validators/src/index.ts"],
+      "@pulsefit/api-client": ["../../libs/api-client/src/index.ts"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules"]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "ui-tokens",
+  "root": "libs/ui-tokens",
+  "projectType": "library",
+  "sourceRoot": "libs/ui-tokens/src",
+  "tags": ["scope:shared", "type:lib", "lang:typescript"],
+  "targets": {}
+}

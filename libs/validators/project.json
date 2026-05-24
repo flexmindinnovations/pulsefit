@@ -1,0 +1,8 @@
+{
+  "name": "validators",
+  "root": "libs/validators",
+  "projectType": "library",
+  "sourceRoot": "libs/validators/src",
+  "tags": ["scope:shared", "type:lib", "lang:typescript"],
+  "targets": {}
+}

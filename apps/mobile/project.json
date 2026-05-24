@@ -1,0 +1,23 @@
+{
+  "name": "mobile",
+  "root": "apps/mobile",
+  "projectType": "application",
+  "sourceRoot": "apps/mobile/src",
+  "tags": ["scope:mobile", "type:app", "lang:typescript"],
+  "targets": {
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "expo start --web",
+        "cwd": "apps/mobile"
+      }
+    },
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npx expo export --platform web",
+        "cwd": "apps/mobile"
+      }
+    }
+  }
+}

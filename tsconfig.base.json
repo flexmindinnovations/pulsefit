@@ -16,6 +16,15 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@org/source"]
+    "customConditions": ["@org/source"],
+    "baseUrl": ".",
+    "paths": {
+      "@pulsefit/types": ["libs/types/src/index.ts"],
+      "@pulsefit/i18n": ["libs/i18n/src/index.ts"],
+      "@pulsefit/ui-tokens": ["libs/ui-tokens/src/index.ts"],
+      "@pulsefit/utils": ["libs/utils/src/index.ts"],
+      "@pulsefit/validators": ["libs/validators/src/index.ts"],
+      "@pulsefit/api-client": ["libs/api-client/src/index.ts"]
+    }
   }
 }

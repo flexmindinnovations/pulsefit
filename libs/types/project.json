@@ -1,0 +1,8 @@
+{
+  "name": "types",
+  "root": "libs/types",
+  "projectType": "library",
+  "sourceRoot": "libs/types/src",
+  "tags": ["scope:shared", "type:lib", "lang:typescript"],
+  "targets": {}
+}

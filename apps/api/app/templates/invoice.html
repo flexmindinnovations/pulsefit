@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Invoice - PulseFit</title>
+<style>
+    @page {
+        size: A4;
+        margin: 20mm;
+    }
+    body {
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        color: #1F2937;
+        margin: 0;
+        padding: 0;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    .header {
+        border-bottom: 2px solid #E5E7EB;
+        padding-bottom: 20px;
+        margin-bottom: 30px;
+    }
+    .logo-container {
+        float: left;
+    }
+    .logo {
+        font-size: 28px;
+        font-weight: 800;
+        color: #CCFF00;
+        background-color: #0B0F19;
+        padding: 5px 15px;
+        border-radius: 6px;
+        display: inline-block;
+    }
+    .invoice-title-container {
+        float: right;
+        text-align: right;
+    }
+    .invoice-title {
+        font-size: 24px;
+        font-weight: 700;
+        color: #111827;
+    }
+    .clear {
+        clear: both;
+    }
+    .info-section {
+        margin-top: 20px;
+        margin-bottom: 40px;
+    }
+    .company-info {
+        float: left;
+        width: 48%;
+    }
+    .bill-to {
+        float: right;
+        width: 48%;
+        text-align: right;
+    }
+    .company-info h3, .bill-to h3 {
+        font-size: 12px;
+        text-transform: uppercase;
+        color: #9CA3AF;
+        margin-top: 0;
+        margin-bottom: 8px;
+        letter-spacing: 0.05em;
+    }
+    .company-info p, .bill-to p {
+        margin: 0 0 5px 0;
+        color: #374151;
+    }
+    .company-info strong, .bill-to strong {
+        color: #111827;
+    }
+    .metadata-table {
+        width: 100%;
+        margin-bottom: 30px;
+        border-collapse: collapse;
+    }
+    .metadata-table th {
+        background-color: #F3F4F6;
+        color: #374151;
+        font-size: 12px;
+        font-weight: 600;
+        text-align: left;
+        padding: 8px 12px;
+        border: 1px solid #E5E7EB;
+    }
+    .metadata-table td {
+        padding: 8px 12px;
+        border: 1px solid #E5E7EB;
+        color: #4B5563;
+    }
+    .items-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 40px;
+    }
+    .items-table th {
+        background-color: #0B0F19;
+        color: #FFFFFF;
+        font-size: 12px;
+        font-weight: 600;
+        text-align: left;
+        padding: 12px;
+    }
+    .items-table td {
+        padding: 12px;
+        border-bottom: 1px solid #E5E7EB;
+        color: #374151;
+    }
+    .totals-container {
+        float: right;
+        width: 40%;
+        margin-bottom: 40px;
+    }
+    .total-line {
+        padding: 6px 0;
+        border-bottom: 1px solid #F3F4F6;
+    }
+    .total-line.final {
+        border-bottom: none;
+        font-size: 16px;
+        font-weight: 700;
+        color: #111827;
+        padding-top: 10px;
+    }
+    .total-label {
+        float: left;
+        color: #6B7280;
+    }
+    .total-value {
+        float: right;
+        text-align: right;
+        color: #111827;
+    }
+    .footer {
+        border-top: 1px solid #E5E7EB;
+        padding-top: 20px;
+        text-align: center;
+        color: #9CA3AF;
+        font-size: 12px;
+        margin-top: 50px;
+        clear: both;
+    }
+</style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo-container">
+            <div class="logo">PULSEFIT</div>
+            <p style="margin: 5px 0 0 0; color: #6B7280; font-size: 12px;">Premium Fitness & Health Club</p>
+        </div>
+        <div class="invoice-title-container">
+            <div class="invoice-title">TAX INVOICE</div>
+            <div style="font-size: 12px; font-weight: 400; color: #6B7280; margin-top: 5px;">Original for Recipient</div>
+        </div>
+        <div class="clear"></div>
+    </div>
+
+    <div class="info-section">
+        <div class="company-info">
+            <h3>From</h3>
+            <p><strong>PulseFit Private Limited</strong></p>
+            <p>Plot No. 42, Tech Park Avenue</p>
+            <p>Sector 62, Noida, UP - 201301</p>
+            <p>GSTIN: 09AAECP1234F1Z5</p>
+            <p>Email: billing@pulsefit.com</p>
+        </div>
+        <div class="bill-to">
+            <h3>Bill To</h3>
+            <p><strong>{{ member_name }}</strong></p>
+            <p>Phone: {{ member_phone }}</p>
+            <p>Email: {{ member_email }}</p>
+            <p>Address: {{ member_address }}</p>
+        </div>
+        <div class="clear"></div>
+    </div>
+
+    <table class="metadata-table">
+        <thead>
+            <tr>
+                <th style="width: 25%;">Invoice Number</th>
+                <th style="width: 25%;">Date of Issue</th>
+                <th style="width: 25%;">Payment Method</th>
+                <th style="width: 25%;">Transaction ID</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>INV-{{ invoice_number }}</td>
+                <td>{{ invoice_date }}</td>
+                <td>{{ payment_method }}</td>
+                <td>{{ transaction_id }}</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <table class="items-table">
+        <thead>
+            <tr>
+                <th style="width: 50%;">Description</th>
+                <th style="width: 20%; text-align: right;">Unit Price</th>
+                <th style="width: 10%; text-align: center;">Qty</th>
+                <th style="width: 20%; text-align: right;">Taxable Amount</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <strong>{{ plan_name }} Membership</strong><br/>
+                    <span style="font-size: 12px; color: #6B7280;">Duration: {{ plan_duration }} days</span>
+                </td>
+                <td style="text-align: right;">{{ currency }} {{ taxable_amount }}</td>
+                <td style="text-align: center;">1</td>
+                <td style="text-align: right;">{{ currency }} {{ taxable_amount }}</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="totals-container">
+        <div class="total-line">
+            <span class="total-label">Subtotal (Taxable)</span>
+            <span class="total-value">{{ currency }} {{ taxable_amount }}</span>
+            <div class="clear"></div>
+        </div>
+        <div class="total-line">
+            <span class="total-label">CGST (9%)</span>
+            <span class="total-value">{{ currency }} {{ cgst }}</span>
+            <div class="clear"></div>
+        </div>
+        <div class="total-line">
+            <span class="total-label">SGST (9%)</span>
+            <span class="total-value">{{ currency }} {{ sgst }}</span>
+            <div class="clear"></div>
+        </div>
+        <div class="total-line final">
+            <span class="total-label">Total (GST Incl.)</span>
+            <span class="total-value">{{ currency }} {{ total_amount }}</span>
+            <div class="clear"></div>
+        </div>
+    </div>
+    <div class="clear"></div>
+
+    <div class="footer">
+        <p>This is a computer-generated tax invoice and requires no signature.</p>
+        <p>Thank you for choosing PulseFit! Let's power your fitness journey.</p>
+        <p>PulseFit Support: support@pulsefit.com | Website: www.pulsefit.com</p>
+    </div>
+</body>
+</html>
